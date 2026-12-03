@@ -1442,6 +1442,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "ratatui-textarea"
+version = "0.9.5"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "81f352556099c227d581a48fc7791c8f8569ad9a472a85fa8e4910c33fe1b19a"
+dependencies = [
+ "ratatui-core",
+ "ratatui-widgets",
+ "unicode-segmentation",
+ "unicode-width",
+]
+
+[[package]]
 name = "ratatui-widgets"
 version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1463,11 +1475,12 @@ dependencies = [
 
 [[package]]
 name = "ratcn"
-version = "0.0.3"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "75c2a4b0de6235b0ecaeb49a50460324b2eddf6f8b792bb283206acf06d1de9a"
+checksum = "1a61caebfd554a6a95ca194bfb71145b36b67136a02a893a14e364b6419ef41c"
 dependencies = [
  "ratatui",
+ "ratatui-textarea",
  "unicode-segmentation",
  "unicode-width",
 ]
